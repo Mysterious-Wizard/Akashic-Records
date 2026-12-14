@@ -25,14 +25,12 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center"><b>Bookshelf & History</b></td>
-      <td align="center"><b>Infinite Reader</b></td>
-      <td align="center"><b>Chapter Index</b></
+      <td align="center"><b>Bookshelf</b></td>
+      <td align="center"><b>Global Search</b></td>
     </tr>
     <tr>
-      <td><img src="docs/screenshots/01_library.png" width="200" alt="Bookshelf Screen"/></td>
-      <td><img src="docs/screenshots/02_reader_hud.png" width="200" alt="Reader Screen"/></td>
-      <td><img src="docs/screenshots/03_toc_sheet.png" width="200" alt="Chapter Index"/></td>
+      <td><img src="docs/screenshots/01_bookshelf.jpeg" width="240" alt="Empty bookshelf screen"/></td>
+      <td><img src="docs/screenshots/02_global_search.jpeg" width="240" alt="Global novel search screen"/></td>
     </tr>
   </table>
 </div>
@@ -52,6 +50,8 @@
 ---
 
 ## Quickstart
+
+Online reading requires an HTTPS backend configured with the APK signing certificate's SHA-256 fingerprint, plus a phone with Google-trusted hardware key attestation and locked verified boot. The backend stores an installation identifier for access control; no shared key is required in the app.
 
 1. **Install the Client**
    Download the latest Akashic Records APK from the [Releases](../../releases/latest) page and install it on your Android device.
@@ -102,8 +102,6 @@ dart run build_runner build --delete-conflicting-outputs
 flutter build apk --release
 ```
 
-Online reading requires an HTTPS backend configured with your APK signing certificate SHA-256 fingerprint and a phone with Google-trusted hardware key attestation and locked verified boot. The backend stores an installation identifier for access control. No shared key is required in the app.
-
 The signed binary is output to `build/app/outputs/flutter-apk/app-release.apk`.
 
 ### Verification
@@ -119,4 +117,4 @@ flutter test
 
 Copyright © 2026 Manav Kohli. Distributed under a **Non-Commercial License**.
 
-Personal, educational, and non-commercial use is permitted. Commercial redistribution, monetization, or resale of this software or derivative works is strictly prohibited. See [LICENSE](LICENSE) for full terms.
+Personal, educational, and other non-commercial use, including modification, is permitted under the terms in [LICENSE](LICENSE). Commercial use is reserved exclusively to the copyright holder; redistribution is not permitted.
