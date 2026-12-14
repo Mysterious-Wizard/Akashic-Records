@@ -1,0 +1,75 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+build/debug-info/
+
+# Android Studio & Build Artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+.kotlin/
+android/.kotlin/
+
+# Keystore & Android Signing Secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+key.properties*
+!key.properties.example
+*.apk
+*.aab
+
+# Environment & Compile Defines
+.env*
+dart_defines*.json*
+!dart_defines.example.json
+
+# Claude & Task Notes
+.claude*
+task*.md
+CLAUDE.md
+
+# Firebase Configurations (contain project API keys/app IDs)
+google-services.json*
+!google-services.json.example
+GoogleService-Info.plist*
+!GoogleService-Info.plist.example
+*firebase-adminsdk*.json
+service-account*.json
